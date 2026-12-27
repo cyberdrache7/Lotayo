@@ -44,8 +44,8 @@ body.lay-3 .hero h1,body.lay-5 .hero h1{text-shadow:none}
 .btn-a:hover{filter:brightness(1.07)}
 .head-tel{transition:transform .3s ease,box-shadow .3s ease,filter .3s ease}
 .head-tel:hover{transform:translateY(-1px);filter:brightness(1.08);box-shadow:0 8px 22px rgba(5,15,25,.25),0 0 18px -4px var(--c2,#ffb400)}
-form.demo-form button,form.review button{transition:transform .3s ease,box-shadow .3s ease,filter .3s ease}
-form.demo-form button:hover,form.review button:hover{transform:translateY(-2px);filter:brightness(1.07);box-shadow:0 10px 26px rgba(5,15,25,.28),0 0 20px -4px var(--c2,#ffb400)}
+form.demo-form button,form.review button,form.order button{transition:transform .3s ease,box-shadow .3s ease,filter .3s ease}
+form.demo-form button:hover,form.review button:hover,form.order button:hover{transform:translateY(-2px);filter:brightness(1.07);box-shadow:0 10px 26px rgba(5,15,25,.28),0 0 20px -4px var(--c2,#ffb400)}
 
 /* ---------- Karten: Lift, Schatten, Hover-Zoom ---------- */
 .svc li,.rev,.card,.step{transition:transform .45s cubic-bezier(.22,.61,.21,1),box-shadow .45s ease,border-color .45s ease}

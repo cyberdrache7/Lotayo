@@ -1,11 +1,37 @@
 <!DOCTYPE html>
-<!-- lotayo Webdesign Uebersicht | Kontakt-Mail aktualisiert 27.12.2026 -->
 <html lang="de">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>lotayo Webdesign – Homepage-Beispiele für lokale Unternehmen</title>
-<meta name="description" content="lotayo Webdesign erstellt Homepages für lokale Unternehmen und betreut Ihr Google-Unternehmensprofil. 50 Beispiel-Homepages aus vielen Branchen ansehen und bewerten.">
+<title>lotayo – Homepage erstellen lassen &amp; Google-Profil-Pflege für lokale Firmen</title>
+<meta name="description" content="lotayo baut moderne Homepages für lokale Unternehmen (ab 249 €) und pflegt Ihr Google-Unternehmensprofil: Einrichtung ab 99 €, Betreuung ab 79 €/Monat, monatlich kündbar. Kostenloser Profil-Check, ehrliche Festpreise, keine Werbung.">
+<link rel="canonical" href="https://cyberdrache7.github.io/Lotayo/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="lotayo">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="lotayo – Homepage erstellen lassen &amp; Google-Profil-Pflege">
+<meta property="og:description" content="Moderne Homepages ab 249 € und gepflegte Google-Unternehmensprofile für lokale Firmen. Kostenloser Profil-Check, ehrliche Festpreise, keine Werbung.">
+<meta property="og:url" content="https://cyberdrache7.github.io/Lotayo/">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "lotayo",
+  "description": "Homepage-Erstellung und Google-Unternehmensprofil-Pflege für lokale Unternehmen.",
+  "url": "https://cyberdrache7.github.io/Lotayo/",
+  "email": "theile.tobias.business@gmail.com",
+  "priceRange": "ab 99 €",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Düsternortstr. 92",
+    "postalCode": "27755",
+    "addressLocality": "Delmenhorst",
+    "addressCountry": "DE"
+  },
+  "areaServed": "Delmenhorst und Umgebung"
+}
+</script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -15,8 +41,9 @@ a{text-decoration:none;color:inherit}
 header.top{background:rgba(6,11,20,.78);backdrop-filter:blur(14px) saturate(1.5);-webkit-backdrop-filter:blur(14px) saturate(1.5);color:#fff;padding:16px 0;position:sticky;top:0;z-index:40;border-bottom:1px solid rgba(255,255,255,.08);transition:box-shadow .4s ease}
 .top-in{display:flex;align-items:center;gap:14px}
 .brand{font-size:1.32rem;font-weight:800;letter-spacing:-.01em}.brand span{color:#ffb400;text-shadow:0 0 18px rgba(255,180,0,.55)}
-.top nav{margin-left:auto;display:flex;gap:20px;font-size:.94rem}
+.top nav{margin-left:auto;display:flex;gap:20px;font-size:.94rem;align-items:center}
 .top nav a{opacity:.85;transition:opacity .3s,color .3s}.top nav a:hover{opacity:1;color:#22d3ee}
+.top nav a.nav-cta{opacity:1;background:linear-gradient(135deg,#ffb400,#ff7a45);color:#181106;font-weight:700;padding:9px 16px;border-radius:10px;box-shadow:0 0 18px -4px rgba(255,180,0,.55)}
 .hero{position:relative;overflow:hidden;color:#fff;padding:96px 0 84px;background:linear-gradient(160deg,#060b16,#0a1830 55%,#081120)}
 .hero::before{content:'';position:absolute;inset:-22%;background:radial-gradient(420px 300px at 18% 30%,rgba(34,211,238,.34),transparent 65%),radial-gradient(520px 360px at 82% 18%,rgba(167,139,250,.30),transparent 65%),radial-gradient(460px 340px at 62% 88%,rgba(255,180,0,.20),transparent 65%);filter:blur(46px);animation:fx-mesh 20s ease-in-out infinite alternate;will-change:transform}
 .hero::after{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(148,197,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(148,197,255,.055) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse 90% 80% at 50% 20%,#000 30%,transparent 75%);mask-image:radial-gradient(ellipse 90% 80% at 50% 20%,#000 30%,transparent 75%)}
@@ -45,9 +72,17 @@ h2{font-size:clamp(1.7rem,3.4vw,2.2rem);margin:8px 0 12px;letter-spacing:-.02em;
 .card h3{margin-bottom:8px;font-size:1.12rem;color:#fff}
 .card p{font-size:.95rem;color:#a9bccb}
 .card .num{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,rgba(34,211,238,.25),rgba(167,139,250,.25));border:1px solid rgba(34,211,238,.45);color:#7dd3fc;font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:14px;box-shadow:0 0 18px -4px rgba(34,211,238,.5)}
+.card .price{display:block;margin-top:16px;font-size:1.35rem;font-weight:800;color:#ffb400;letter-spacing:-.01em}
+.card .price small{display:block;font-size:.78rem;font-weight:600;color:#9db4ca;letter-spacing:.02em;margin-top:2px}
+.card .order-link{display:inline-block;margin-top:12px;font-weight:700;color:#22d3ee;font-size:.94rem}
+.card .order-link:hover{color:#7dd3fc}
 .alt{background:rgba(255,255,255,.02);border-top:1px solid rgba(255,255,255,.06);border-bottom:1px solid rgba(255,255,255,.06)}
+.cta-band{background:linear-gradient(120deg,rgba(255,180,0,.13),rgba(34,211,238,.10));border:1px solid rgba(255,180,0,.35);border-radius:20px;padding:34px;display:flex;gap:24px;align-items:center;flex-wrap:wrap;backdrop-filter:blur(12px)}
+.cta-band h2{margin:0 0 6px;font-size:clamp(1.4rem,3vw,1.8rem)}
+.cta-band p{color:#c3d3e4;max-width:620px}
+.cta-band .btn{margin-left:auto;white-space:nowrap}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}
-.step{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.10);border-radius:16px;padding:20px;color:#c3d3e4}
+.step{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.10);border-radius:16px;padding:20px;color:#c3d3e4;font-size:.94rem}
 .step b{color:#22d3ee;display:block;margin-bottom:6px}
 .toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:26px 0 8px}
 .toolbar input{flex:1;min-width:220px;padding:13px 16px;border:1px solid rgba(255,255,255,.16);border-radius:12px;font:inherit;background:rgba(255,255,255,.05);color:#eaf2f9}
@@ -65,237 +100,328 @@ h2{font-size:clamp(1.7rem,3.4vw,2.2rem);margin:8px 0 12px;letter-spacing:-.02em;
 .demo-card h3{font-size:1.04rem;color:#fff}
 .demo-card p{font-size:.88rem;color:#93a9bd;flex:1}
 .demo-card .go{font-weight:700;color:#ffb400;font-size:.92rem}
+.faq{max-width:820px;margin-top:26px;display:flex;flex-direction:column;gap:12px}
+.faq details{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.11);border-radius:14px;padding:4px 22px;backdrop-filter:blur(12px)}
+.faq summary{cursor:pointer;font-weight:700;color:#fff;padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';color:#ffb400;font-size:1.5rem;font-weight:800;line-height:1;flex:none}
+.faq details[open ] summary::after{content:'–'}
+.faq details p{color:#a9bccb;font-size:.95rem;padding:0 0 16px}
 .empty-note{background:rgba(255,180,0,.07);border:1px solid rgba(255,180,0,.35);border-radius:16px;padding:22px;color:#f0d48a}
 .review-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start;margin-top:26px}
-form.review{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.11);border-radius:18px;padding:26px;backdrop-filter:blur(12px)}
-form.review h3{color:#fff}
-form.review label{display:block;font-weight:600;font-size:.9rem;margin:14px 0 6px;color:#d7e5f2}
-form.review input[type=text],form.review textarea{width:100%;padding:12px 13px;border:1px solid rgba(255,255,255,.16);border-radius:10px;font:inherit;background:rgba(255,255,255,.05);color:#eaf2f9}
-form.review input::placeholder,form.review textarea::placeholder{color:#7d93a8}
+form.review,form.order{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.11);border-radius:18px;padding:26px;backdrop-filter:blur(12px)}
+form.review h3,form.order h3{color:#fff}
+form.review label,form.order label{display:block;font-weight:600;font-size:.9rem;margin:14px 0 6px;color:#d7e5f2}
+form.review input[type=text],form.review input[type=email],form.review textarea,form.order input[type=text],form.order input[type=email],form.order input[type=tel],form.order textarea,form.order select{width:100%;padding:12px 13px;border:1px solid rgba(255,255,255,.16);border-radius:10px;font:inherit;background:rgba(255,255,255,.05);color:#eaf2f9}
+form.order select option{color:#14202b}
+form.review input::placeholder,form.review textarea::placeholder,form.order input::placeholder,form.order textarea::placeholder{color:#7d93a8}
+.req{color:#ffb400;font-weight:800}
+.opt{color:#7d93a8;font-weight:400;font-size:.82rem}
+.hint{background:rgba(34,211,238,.08);border:1px solid rgba(34,211,238,.35);border-radius:12px;padding:14px 16px;font-size:.9rem;color:#bfe9f7;margin-top:18px}
 .stars-input{display:flex;flex-direction:row-reverse;justify-content:flex-end;gap:2px}
 .stars-input input{position:absolute;opacity:0;pointer-events:none}
 .stars-input label{font-size:2rem;line-height:1;color:#41556b;cursor:pointer;margin:0;padding:0 2px;transition:color .25s,text-shadow .25s}
 .stars-input label:hover,.stars-input label:hover~label,.stars-input input:checked~label{color:#ffb400;text-shadow:0 0 16px rgba(255,180,0,.6)}
-form.review button{margin-top:20px;width:100%;padding:14px;border:none;border-radius:12px;background:linear-gradient(135deg,#ffb400,#ff7a45);color:#181106;font-weight:700;font-size:1rem;cursor:pointer;box-shadow:0 0 24px -6px rgba(255,180,0,.5)}
+form.review button,form.order button{margin-top:20px;width:100%;padding:14px;border:none;border-radius:12px;background:linear-gradient(135deg,#ffb400,#ff7a45);color:#181106;font-weight:700;font-size:1rem;cursor:pointer;box-shadow:0 0 24px -6px rgba(255,180,0,.5)}
+.order-wrap{max-width:780px;margin-top:26px}
 .danke{display:none;background:rgba(34,197,94,.10);border:1px solid rgba(34,197,94,.4);color:#9fe8b4;border-radius:16px;padding:18px 20px;margin-top:20px}
 footer.site{background:#030509;color:#8fa5ba;padding:42px 0 28px;font-size:.9rem;border-top:1px solid rgba(255,255,255,.08)}
 footer.site b{color:#fff}
+footer.site nav{display:flex;gap:20px;margin-top:12px;flex-wrap:wrap}
+footer.site a{opacity:.85}footer.site a:hover{opacity:1;color:#ffb400}
 footer.site .demo-note{border-top:1px solid rgba(255,255,255,.10);margin-top:20px;padding-top:14px;font-size:.8rem;opacity:.75}
 .noresult{display:none;color:#93a9bd;margin-top:14px}
-@media(max-width:900px){.grid3,.cards,.steps{grid-template-columns:1fr 1fr}.review-grid{grid-template-columns:1fr}.hero{padding:64px 0 56px}}
-@media(max-width:560px){.grid3,.cards,.steps{grid-template-columns:1fr}.top nav{display:none}.stat{min-width:calc(50% - 7px)}}
+@media(max-width:900px){.grid3,.cards,.steps{grid-template-columns:1fr 1fr}.review-grid{grid-template-columns:1fr}.hero{padding:64px 0 56px}.cta-band .btn{margin-left:0}}
+@media(max-width:560px){.grid3,.grid3.four,.cards,.steps{grid-template-columns:1fr}.top nav a:not(.nav-cta){display:none}.stat{min-width:calc(50% - 7px)}}
 </style>
 <link rel="stylesheet" href="fx.css">
 </head>
 <body>
 <header class="top"><div class="wrap top-in">
   <div class="brand">lotayo <span>Webdesign</span></div>
-  <nav><a href="#leistungen">Leistungen</a><a href="#beispiele">Beispiele</a><a href="#bewertungen">Bewertungen</a><a href="#kontakt">Kontakt</a></nav>
+  <nav><a href="#leistungen">Leistungen</a><a href="#ablauf">Ablauf</a><a href="#warum">Warum lotayo</a><a href="#beispiele">Beispiele</a><a href="#faq">FAQ</a><a href="#bewertungen">Bewertungen</a><a class="nav-cta" href="#bestellen">Jetzt bestellen</a></nav>
 </div></header>
 
 <div class="hero"><div class="wrap">
   <h1>Eine Homepage, die Kunden bringt. <em>Und ein Google-Profil, das perfekt gepflegt ist.</em></h1>
-  <p>Wir bauen moderne Homepages für lokale Unternehmen und pflegen Ihr Google-Unternehmensprofil: korrekte Daten, aktuelle Fotos, beantwortete Bewertungen. Wichtig: Wir schalten keine Werbung — wir halten Ihren Eintrag vollständig und aktuell. Schauen Sie sich unsere Beispiele an: 50 fertige Demo-Homepages aus den unterschiedlichsten Branchen.</p>
-  <div class="cta"><a class="btn btn-a" href="#beispiele">Beispiele ansehen</a><a class="btn btn-b" href="#bewertungen">Bewertung abgeben</a></div>
+  <p>Wir bauen moderne Homepages für lokale Unternehmen und pflegen Ihr Google-Unternehmensprofil: korrekte Daten, aktuelle Fotos, beantwortete Bewertungen. Wichtig: Wir schalten keine Werbung — wir halten Ihren Eintrag vollständig und aktuell. Starten Sie mit dem kostenlosen Profil-Check oder schauen Sie sich unsere 50 Beispiel-Homepages an.</p>
+  <div class="cta"><a class="btn btn-a" href="#bestellen" data-paket="Kostenloser Profil-Check">Kostenlosen Profil-Check sichern</a><a class="btn btn-b" href="#beispiele">Beispiele ansehen</a><a class="btn btn-b" href="#leistungen">Leistungen &amp; Preise</a></div>
   <div class="stats">
     <div class="stat"><b data-count="50">50</b><span>Demo-Homepages</span></div>
-    <div class="stat"><b data-count="8">8</b><span>Design-Familien</span></div>
-    <div class="stat"><b data-count="5">5</b><span>Branchen-Kategorien</span></div>
+    <div class="stat"><b data-count="249" data-prefix="ab " data-suffix=" €">ab 249 €</b><span>Homepage-Erstellung</span></div>
+    <div class="stat"><b data-count="99" data-prefix="ab " data-suffix=" €">ab 99 €</b><span>Profil-Einrichtung</span></div>
     <div class="stat"><b data-count="100" data-suffix="%">100%</b><span>kostenlos ansehen</span></div>
   </div>
 </div></div>
 
 <section id="leistungen"><div class="wrap">
-  <p class="kicker">Leistungen</p><h2>Alles aus einer Hand</h2>
-  <p class="lead">Kein Baukasten-Chaos, keine Warteschleife: Sie bekommen einen festen Ansprechpartner, der Ihre Homepage erstellt und Ihr Google-Profil pflegt. Den genauen Preis besprechen wir vorab transparent – er richtet sich nach dem Umfang Ihres Projekts.</p>
+  <p class="kicker">Leistungen &amp; Preise</p><h2>Alles aus einer Hand — zu ehrlichen Festpreisen</h2>
+  <p class="lead">Kein Baukasten-Chaos, keine Warteschleife, keine Stundenzettel: Sie sehen die Einstiegspreise direkt hier auf der Seite. Den genauen Festpreis für Ihr Projekt bekommen Sie vorab schriftlich als Angebot per E-Mail — erst wenn Sie das Angebot bestätigen, wird es kostenpflichtig.</p>
   <div class="grid3 four">
-    <div class="card"><div class="num">1</div><h3>Homepage-Erstellung</h3><p>Eine moderne, schnelle Homepage, die auf Handy und Computer überzeugt – mit Ihren Leistungen, Fotos, Öffnungszeiten und Kontaktformular. Änderungen besprechen wir per E-Mail, Sie geben nur das Okay.</p></div>
-    <div class="card"><div class="num">2</div><h3>Homepage-Relaunch</h3><p>Alte Homepage? Wir bauen sie wieder zum Leben. Viele Firmen haben eine veraltete Seite, die auf dem Handy kaum lesbar ist. Wir übernehmen Ihre bestehende Homepage und machen sie neu: modernes Design, schnelle Ladezeit — Texte, Logo und Domain bleiben Ihres, nur frisch, übersichtlich und auf heutigem Stand. Auf Wunsch gleich mit gepflegtem Google-Profil dazu.</p></div>
-    <div class="card"><div class="num">3</div><h3>Google-Profil & Maps</h3><p>Wir richten Ihr Google-Unternehmensprofil sauber ein und halten es aktuell: richtige Kategorie, Öffnungszeiten, Fotos, Leistungen und Beschreibung. Keine Werbeanzeigen, keine Kampagnen — saubere Profil-Pflege, mehr nicht.</p></div>
-    <div class="card"><div class="num">4</div><h3>Betreuung im Monatsabo</h3><p>Wir halten Homepage und Google-Profil aktuell, beantworten Bewertungen und posten Neuigkeiten – Sie kümmern sich um Ihr Geschäft. Monatlich kündbar, ohne versteckte Kosten.</p></div>
+    <div class="card"><div class="num">1</div><h3>Neue Homepage erstellen</h3><p>Eine moderne, schnelle Homepage, die auf Handy und Computer überzeugt — mit Ihren Leistungen, Fotos, Öffnungszeiten und Kontaktformular. Änderungen besprechen wir per E-Mail, Sie geben nur das Okay.</p><span class="price">ab 249 €<small>einmalig · Festpreis nach Angebot</small></span><a class="order-link" href="#bestellen" data-paket="Neue Homepage erstellen">Diese Leistung anfragen →</a></div>
+    <div class="card"><div class="num">2</div><h3>Alte Homepage neu aufbauen</h3><p>Wir bauen Ihre alte Homepage wieder zum Leben: modernes Design, schnelle Ladezeit, auf dem Handy gut lesbar. Texte, Logo und Domain bleiben Ihres — nur frisch, übersichtlich und auf heutigem Stand. Auf Wunsch gleich mit gepflegtem Google-Profil dazu.</p><span class="price">ab 249 €<small>einmalig · Festpreis nach Angebot</small></span><a class="order-link" href="#bestellen" data-paket="Alte Homepage neu aufbauen (Relaunch)">Diese Leistung anfragen →</a></div>
+    <div class="card"><div class="num">3</div><h3>Google-Profil einrichten &amp; pflegen</h3><p>Wir richten Ihr Google-Unternehmensprofil sauber ein: richtige Kategorie, korrekte Daten, Öffnungszeiten, Fotos, Leistungen und Beschreibung. Keine Werbeanzeigen, keine Kampagnen — saubere Profil-Pflege, mehr nicht.</p><span class="price">ab 99 €<small>Einrichtung · einmalig</small></span><a class="order-link" href="#bestellen" data-paket="Google-Profil einrichten &amp; pflegen">Diese Leistung anfragen →</a></div>
+    <div class="card"><div class="num">4</div><h3>Laufende Betreuung</h3><p>Wir halten Homepage und Google-Profil aktuell, beantworten Bewertungen und pflegen Daten und Fotos — Sie kümmern sich um Ihr Geschäft. Mit kurzem Monatsbericht per E-Mail und ohne versteckte Kosten.</p><span class="price">ab 79 €/Monat<small>monatlich kündbar · keine Mindestlaufzeit</small></span><a class="order-link" href="#bestellen" data-paket="Laufende Betreuung">Diese Leistung anfragen →</a></div>
   </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="cta-band">
+    <div><h2>Unsicher, wo Ihr Google-Profil steht?</h2><p>Wir sehen uns Ihr Unternehmensprofil kostenlos an und schicken Ihnen per E-Mail eine ehrliche Einschätzung, was fehlt und was sich verbessern lässt. Unverbindlich — Sie entscheiden danach in Ruhe.</p></div>
+    <a class="btn btn-a" href="#bestellen" data-paket="Kostenloser Profil-Check">Kostenlosen Profil-Check anfordern</a>
+  </div>
+</div></section>
+
+<section class="alt" id="ablauf"><div class="wrap">
+  <p class="kicker">Ablauf</p><h2>So läuft es — Schritt für Schritt</h2>
+  <p class="lead">Alles schriftlich per E-Mail, ohne Telefon-Warteschleife und ohne Fachchinesisch. Sie sehen jeden Stand, bevor Sie entscheiden.</p>
   <div class="steps">
-    <div class="step"><b>Schritt 1</b>Sie schreiben uns kurz, was Sie brauchen – per E-Mail.</div>
-    <div class="step"><b>Schritt 2</b>Sie sehen einen fertigen Entwurf Ihrer Seite über einen Vorschau-Link.</div>
-    <div class="step"><b>Schritt 3</b>Änderungswünsche per E-Mail an uns – wir arbeiten sie ein.</div>
-    <div class="step"><b>Schritt 4</b>Ihre Seite geht auf Ihrer Domain live, Ihr Google-Profil wird betreut.</div>
+    <div class="step"><b>Schritt 1 · Anfrage</b>Sie füllen kurz das Formular unten aus oder schreiben uns eine E-Mail.</div>
+    <div class="step"><b>Schritt 2 · Kostenloser Check</b>Wir prüfen Ihre Homepage und Ihr Google-Profil und schicken Ihnen eine ehrliche Einschätzung.</div>
+    <div class="step"><b>Schritt 3 · Angebot</b>Sie erhalten einen schriftlichen Festpreis. Erst Ihre Bestätigung macht es kostenpflichtig.</div>
+    <div class="step"><b>Schritt 4 · Bau</b>Wir erstellen Ihre Homepage und richten Ihr Google-Profil sauber ein.</div>
+    <div class="step"><b>Schritt 5 · Vorschau-Link</b>Sie sehen Ihre neue Seite vorab über einen privaten Link — in Ruhe, auf Handy und Computer.</div>
+    <div class="step"><b>Schritt 6 · Ihre Freigabe</b>Änderungswünsche arbeiten wir ein. Erst nach Ihrem Okay geht es weiter.</div>
+    <div class="step"><b>Schritt 7 · Live + Betreuung</b>Ihre Seite geht auf Ihrer Domain online. Auf Wunsch betreuen wir alles laufend weiter.</div>
+  </div>
+</div></section>
+
+<section id="warum"><div class="wrap">
+  <p class="kicker">Warum lotayo</p><h2>Ein Partner vor Ort — ohne Agentur-Attitüde</h2>
+  <p class="lead">Wir sind ein kleines Studio aus Delmenhorst und arbeiten für lokale Unternehmen aus der Region. Das heißt für Sie:</p>
+  <div class="grid3">
+    <div class="card"><h3>Aus Delmenhorst</h3><p>Wir kennen die Region und die Kunden hier. Kurze Wege, verständliche Sprache, alles schriftlich per E-Mail — Sie müssen nirgends anrufen.</p></div>
+    <div class="card"><h3>Ein fester Ansprechpartner</h3><p>Kein Callcenter, kein Ticket-System: Dieselbe Stelle, die Ihre Anfrage liest, baut auch Ihre Homepage und pflegt Ihr Profil.</p></div>
+    <div class="card"><h3>Ehrliche Festpreise</h3><p>Die Einstiegspreise stehen offen auf dieser Seite. Ihren genauen Preis bekommen Sie vorab schriftlich — bevor irgendetwas kostet.</p></div>
+    <div class="card"><h3>Keine Agentur-Preise</h3><p>Große Agenturen verlangen für dieselbe Arbeit oft ein Vielfaches. Wir arbeiten schlank und geben das an Sie weiter.</p></div>
+    <div class="card"><h3>Keine versteckten Kosten</h3><p>Keine Werbung, keine Zusatzverkäufe, keine Überraschungen auf der Rechnung. Was nicht vereinbart ist, wird nicht berechnet.</p></div>
+    <div class="card"><h3>Monatlich kündbar</h3><p>Die Betreuung läuft ohne Mindestlaufzeit. Und: Homepage, Domain und Google-Profil bleiben immer Ihres — Sie bleiben Eigentümer.</p></div>
   </div>
 </div></section>
 
 <section class="alt" id="beispiele"><div class="wrap">
-  <p class="kicker">Beispiele</p><h2>50 Demo-Homepages – eine könnte Ihre sein</h2>
-  <p class="lead">Jede Beispielseite ist komplett aufgebaut wie eine echte Firmen-Homepage: Startbereich, Leistungen, Über uns, Kundenbewertungen, Öffnungszeiten und Kontaktformular. Alle Unternehmen sind fiktiv – Ihre echte Seite gestalten wir mit Ihren Inhalten und in Ihrem Stil.</p>
-  <div class="toolbar"><input id="suche" type="text" placeholder="Branche oder Stichwort suchen, z. B. Friseur, Pizza, Werkstatt …"><button class="chip on" data-cat="alle">Alle</button><button class="chip" data-cat="Handwerk & Bau">Handwerk & Bau</button><button class="chip" data-cat="Essen & Trinken">Essen & Trinken</button><button class="chip" data-cat="Beauty & Gesundheit">Beauty & Gesundheit</button><button class="chip" data-cat="Dienste & Beratung">Dienste & Beratung</button><button class="chip" data-cat="Handel, Auto & Freizeit">Handel, Auto & Freizeit</button></div>
+  <p class="kicker">Beispiele</p><h2>50 Demo-Homepages — eine könnte Ihre sein</h2>
+  <p class="lead">Jede Beispielseite ist komplett aufgebaut wie eine echte Firmen-Homepage: Startbereich, Leistungen, Über uns, Kundenbewertungen, Öffnungszeiten und Kontaktformular. Alle Unternehmen sind fiktiv — Ihre echte Seite gestalten wir mit Ihren Inhalten und in Ihrem Stil.</p>
+  <div class="toolbar"><input id="suche" type="text" placeholder="Branche oder Stichwort suchen, z. B. Friseur, Pizza, Werkstatt …" aria-label="Beispiel-Homepages durchsuchen"><button class="chip on" data-cat="alle">Alle</button><button class="chip" data-cat="Handwerk & Bau">Handwerk & Bau</button><button class="chip" data-cat="Essen & Trinken">Essen & Trinken</button><button class="chip" data-cat="Beauty & Gesundheit">Beauty & Gesundheit</button><button class="chip" data-cat="Dienste & Beratung">Dienste & Beratung</button><button class="chip" data-cat="Handel, Auto & Freizeit">Handel, Auto & Freizeit</button></div>
   <div class="cat-group" data-cat="Handwerk & Bau"><h3 class="cat-title">Handwerk & Bau</h3><div class="cards"><a class="demo-card" data-cat="Handwerk & Bau" data-search="elektro musterlicht elektriker ihr elektromeisterbetrieb in musterstadt" href="elektriker/">
-  <span class="thumb" style="background:linear-gradient(120deg,#0b5fa5,#07304f)">EM</span>
-  <span class="body"><span class="ind">Elektriker</span><h3>Elektro Musterlicht</h3><p>Ihr Elektromeisterbetrieb in Musterstadt</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#0b5fa5,#07304f)" aria-hidden="true">EM</span>
+  <div class="body"><span class="ind">Elektriker</span><h3>Elektro Musterlicht</h3><p>Ihr Elektromeisterbetrieb in Musterstadt</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Handwerk & Bau" data-search="sanitär & heizung musterthal sanitär & heizung bad, heizung & sanitär aus einer hand" href="sanitaer-heizung/">
-  <span class="thumb" style="background:linear-gradient(120deg,#0e7c86,#084a50)">S&</span>
-  <span class="body"><span class="ind">Sanitär & Heizung</span><h3>Sanitär & Heizung Musterthal</h3><p>Bad, Heizung & Sanitär aus einer Hand</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#0e7c86,#084a50)" aria-hidden="true">S&</span>
+  <div class="body"><span class="ind">Sanitär & Heizung</span><h3>Sanitär & Heizung Musterthal</h3><p>Bad, Heizung & Sanitär aus einer Hand</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Handwerk & Bau" data-search="malerbetrieb musterfarbe maler & lackierer farbe, die räume verändert" href="maler/">
-  <span class="thumb" style="background:linear-gradient(120deg,#7c4dbd,#3d2b57)">MM</span>
-  <span class="body"><span class="ind">Maler & Lackierer</span><h3>Malerbetrieb Musterfarbe</h3><p>Farbe, die Räume verändert</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#7c4dbd,#3d2b57)" aria-hidden="true">MM</span>
+  <div class="body"><span class="ind">Maler & Lackierer</span><h3>Malerbetrieb Musterfarbe</h3><p>Farbe, die Räume verändert</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Handwerk & Bau" data-search="dachdeckerei musterdach dachdeckerei ihr dach in meisterhand" href="dachdecker/">
-  <span class="thumb" style="background:linear-gradient(120deg,#37474f,#1c262b)">DM</span>
-  <span class="body"><span class="ind">Dachdeckerei</span><h3>Dachdeckerei Musterdach</h3><p>Ihr Dach in Meisterhand</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#37474f,#1c262b)" aria-hidden="true">DM</span>
+  <div class="body"><span class="ind">Dachdeckerei</span><h3>Dachdeckerei Musterdach</h3><p>Ihr Dach in Meisterhand</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Handwerk & Bau" data-search="tischlerei musterholz tischlerei möbel und innenausbau nach maß" href="tischler/">
-  <span class="thumb" style="background:linear-gradient(120deg,#8d5a2b,#4a2f14)">TM</span>
-  <span class="body"><span class="ind">Tischlerei</span><h3>Tischlerei Musterholz</h3><p>Möbel und Innenausbau nach Maß</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#8d5a2b,#4a2f14)" aria-hidden="true">TM</span>
+  <div class="body"><span class="ind">Tischlerei</span><h3>Tischlerei Musterholz</h3><p>Möbel und Innenausbau nach Maß</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Handwerk & Bau" data-search="gartenbau mustergrün garten- & landschaftsbau wir gestalten ihren garten" href="gartenbau/">
-  <span class="thumb" style="background:linear-gradient(120deg,#2e7d32,#17401a)">GM</span>
-  <span class="body"><span class="ind">Garten- & Landschaftsbau</span><h3>Gartenbau Mustergrün</h3><p>Wir gestalten Ihren Garten</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#2e7d32,#17401a)" aria-hidden="true">GM</span>
+  <div class="body"><span class="ind">Garten- & Landschaftsbau</span><h3>Gartenbau Mustergrün</h3><p>Wir gestalten Ihren Garten</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Handwerk & Bau" data-search="musterbau gmbh bauunternehmen bauen mit festpreis und bauzeitenplan" href="bauunternehmen/">
-  <span class="thumb" style="background:linear-gradient(120deg,#455a64,#22303a)">M</span>
-  <span class="body"><span class="ind">Bauunternehmen</span><h3>Musterbau GmbH</h3><p>Bauen mit Festpreis und Bauzeitenplan</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#455a64,#22303a)" aria-hidden="true">M</span>
+  <div class="body"><span class="ind">Bauunternehmen</span><h3>Musterbau GmbH</h3><p>Bauen mit Festpreis und Bauzeitenplan</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Handwerk & Bau" data-search="schlüsseldienst musterschlüssel schlüsseldienst seriös, schnell, zum festpreis" href="schluesseldienst/">
-  <span class="thumb" style="background:linear-gradient(120deg,#263238,#10161a)">SM</span>
-  <span class="body"><span class="ind">Schlüsseldienst</span><h3>Schlüsseldienst Musterschlüssel</h3><p>Seriös, schnell, zum Festpreis</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#263238,#10161a)" aria-hidden="true">SM</span>
+  <div class="body"><span class="ind">Schlüsseldienst</span><h3>Schlüsseldienst Musterschlüssel</h3><p>Seriös, schnell, zum Festpreis</p><span class="go">Demo ansehen →</span></div></a>
 </div></div>
 <div class="cat-group" data-cat="Essen & Trinken"><h3 class="cat-title">Essen & Trinken</h3><div class="cards"><a class="demo-card" data-cat="Essen & Trinken" data-search="restaurant musterhaus restaurant regionale küche im herzen von musterstadt" href="restaurant/">
-  <span class="thumb" style="background:linear-gradient(120deg,#6d2e2e,#38161a)">RM</span>
-  <span class="body"><span class="ind">Restaurant</span><h3>Restaurant Musterhaus</h3><p>Regionale Küche im Herzen von Musterstadt</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#6d2e2e,#38161a)" aria-hidden="true">RM</span>
+  <div class="body"><span class="ind">Restaurant</span><h3>Restaurant Musterhaus</h3><p>Regionale Küche im Herzen von Musterstadt</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Essen & Trinken" data-search="pizzeria musterforno pizzeria echte neapolitanische pizza aus dem holzofen" href="pizzeria/">
-  <span class="thumb" style="background:linear-gradient(120deg,#b03a2e,#571d15)">PM</span>
-  <span class="body"><span class="ind">Pizzeria</span><h3>Pizzeria Musterforno</h3><p>Echte neapolitanische Pizza aus dem Holzofen</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#b03a2e,#571d15)" aria-hidden="true">PM</span>
+  <div class="body"><span class="ind">Pizzeria</span><h3>Pizzeria Musterforno</h3><p>Echte neapolitanische Pizza aus dem Holzofen</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Essen & Trinken" data-search="café musterbohne café ihr wohnzimmer in der altstadt" href="cafe/">
-  <span class="thumb" style="background:linear-gradient(120deg,#a9713f,#4e3018)">CM</span>
-  <span class="body"><span class="ind">Café</span><h3>Café Musterbohne</h3><p>Ihr Wohnzimmer in der Altstadt</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#a9713f,#4e3018)" aria-hidden="true">CM</span>
+  <div class="body"><span class="ind">Café</span><h3>Café Musterbohne</h3><p>Ihr Wohnzimmer in der Altstadt</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Essen & Trinken" data-search="bäckerei musterkrume bäckerei gebacken wie früher – seit 1962" href="baeckerei/">
-  <span class="thumb" style="background:linear-gradient(120deg,#a85b1e,#4d2a0c)">BM</span>
-  <span class="body"><span class="ind">Bäckerei</span><h3>Bäckerei Musterkrume</h3><p>Gebacken wie früher – seit 1962</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#a85b1e,#4d2a0c)" aria-hidden="true">BM</span>
+  <div class="body"><span class="ind">Bäckerei</span><h3>Bäckerei Musterkrume</h3><p>Gebacken wie früher – seit 1962</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Essen & Trinken" data-search="eisdiele mustereis eisdiele hausgemachtes eis seit 1985" href="eisdiele/">
-  <span class="thumb" style="background:linear-gradient(120deg,#e2607a,#7a2540)">EM</span>
-  <span class="body"><span class="ind">Eisdiele</span><h3>Eisdiele Mustereis</h3><p>Hausgemachtes Eis seit 1985</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#e2607a,#7a2540)" aria-hidden="true">EM</span>
+  <div class="body"><span class="ind">Eisdiele</span><h3>Eisdiele Mustereis</h3><p>Hausgemachtes Eis seit 1985</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Essen & Trinken" data-search="food truck musterbiss food truck streetfood auf rädern" href="food-truck/">
-  <span class="thumb" style="background:linear-gradient(120deg,#212121,#000000)">FT</span>
-  <span class="body"><span class="ind">Food Truck</span><h3>Food Truck Musterbiss</h3><p>Streetfood auf Rädern</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#212121,#000000)" aria-hidden="true">FT</span>
+  <div class="body"><span class="ind">Food Truck</span><h3>Food Truck Musterbiss</h3><p>Streetfood auf Rädern</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Essen & Trinken" data-search="catering mustergenuss catering & partyservice vom fingerfood bis zum gala-dinner" href="catering/">
-  <span class="thumb" style="background:linear-gradient(120deg,#5d4037,#2b1c15)">CM</span>
-  <span class="body"><span class="ind">Catering & Partyservice</span><h3>Catering Mustergenuss</h3><p>Vom Fingerfood bis zum Gala-Dinner</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#5d4037,#2b1c15)" aria-hidden="true">CM</span>
+  <div class="body"><span class="ind">Catering & Partyservice</span><h3>Catering Mustergenuss</h3><p>Vom Fingerfood bis zum Gala-Dinner</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Essen & Trinken" data-search="bar musternacht bar & lounge cocktails, wein & gute musik" href="bar/">
-  <span class="thumb" style="background:linear-gradient(120deg,#1a1a2e,#0d0d17)">BM</span>
-  <span class="body"><span class="ind">Bar & Lounge</span><h3>Bar Musternacht</h3><p>Cocktails, Wein & gute Musik</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#1a1a2e,#0d0d17)" aria-hidden="true">BM</span>
+  <div class="body"><span class="ind">Bar & Lounge</span><h3>Bar Musternacht</h3><p>Cocktails, Wein & gute Musik</p><span class="go">Demo ansehen →</span></div></a>
 </div></div>
 <div class="cat-group" data-cat="Beauty & Gesundheit"><h3 class="cat-title">Beauty & Gesundheit</h3><div class="cards"><a class="demo-card" data-cat="Beauty & Gesundheit" data-search="salon musterhaar friseursalon ihr friseur in musterstadt" href="friseur/">
-  <span class="thumb" style="background:linear-gradient(120deg,#37474f,#1f2a30)">SM</span>
-  <span class="body"><span class="ind">Friseursalon</span><h3>Salon Musterhaar</h3><p>Ihr Friseur in Musterstadt</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#37474f,#1f2a30)" aria-hidden="true">SM</span>
+  <div class="body"><span class="ind">Friseursalon</span><h3>Salon Musterhaar</h3><p>Ihr Friseur in Musterstadt</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Beauty & Gesundheit" data-search="kosmetikstudio musterhaut kosmetikstudio natürliche pflege für ihre haut" href="kosmetikstudio/">
-  <span class="thumb" style="background:linear-gradient(120deg,#b5838d,#5e3a42)">KM</span>
-  <span class="body"><span class="ind">Kosmetikstudio</span><h3>Kosmetikstudio Musterhaut</h3><p>Natürliche Pflege für Ihre Haut</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#b5838d,#5e3a42)" aria-hidden="true">KM</span>
+  <div class="body"><span class="ind">Kosmetikstudio</span><h3>Kosmetikstudio Musterhaut</h3><p>Natürliche Pflege für Ihre Haut</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Beauty & Gesundheit" data-search="nagelstudio musterlack nagelstudio schöne nägel, die halten" href="nagelstudio/">
-  <span class="thumb" style="background:linear-gradient(120deg,#d6336c,#6e1238)">NM</span>
-  <span class="body"><span class="ind">Nagelstudio</span><h3>Nagelstudio Musterlack</h3><p>Schöne Nägel, die halten</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#d6336c,#6e1238)" aria-hidden="true">NM</span>
+  <div class="body"><span class="ind">Nagelstudio</span><h3>Nagelstudio Musterlack</h3><p>Schöne Nägel, die halten</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Beauty & Gesundheit" data-search="tattoo-studio mustertinte tattoo-studio custom tattoos seit 2010" href="tattoo-studio/">
-  <span class="thumb" style="background:linear-gradient(120deg,#141414,#000000)">TM</span>
-  <span class="body"><span class="ind">Tattoo-Studio</span><h3>Tattoo-Studio Mustertinte</h3><p>Custom Tattoos seit 2010</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#141414,#000000)" aria-hidden="true">TM</span>
+  <div class="body"><span class="ind">Tattoo-Studio</span><h3>Tattoo-Studio Mustertinte</h3><p>Custom Tattoos seit 2010</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Beauty & Gesundheit" data-search="fitnessstudio musterkraft fitnessstudio trainiere, wann du willst – 24/7 geöffnet" href="fitnessstudio/">
-  <span class="thumb" style="background:linear-gradient(120deg,#c62828,#5f0f0f)">FM</span>
-  <span class="body"><span class="ind">Fitnessstudio</span><h3>Fitnessstudio Musterkraft</h3><p>Trainiere, wann du willst – 24/7 geöffnet</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#c62828,#5f0f0f)" aria-hidden="true">FM</span>
+  <div class="body"><span class="ind">Fitnessstudio</span><h3>Fitnessstudio Musterkraft</h3><p>Trainiere, wann du willst – 24/7 geöffnet</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Beauty & Gesundheit" data-search="yoga-studio musteratem yoga-studio yoga für jeden körper" href="yoga-studio/">
-  <span class="thumb" style="background:linear-gradient(120deg,#5e8c61,#2c4630)">YM</span>
-  <span class="body"><span class="ind">Yoga-Studio</span><h3>Yoga-Studio Musteratem</h3><p>Yoga für jeden Körper</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#5e8c61,#2c4630)" aria-hidden="true">YM</span>
+  <div class="body"><span class="ind">Yoga-Studio</span><h3>Yoga-Studio Musteratem</h3><p>Yoga für jeden Körper</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Beauty & Gesundheit" data-search="physiotherapie musterbeweg physiotherapie wir bringen sie wieder in bewegung" href="physiotherapie/">
-  <span class="thumb" style="background:linear-gradient(120deg,#0277bd,#013a5c)">PM</span>
-  <span class="body"><span class="ind">Physiotherapie</span><h3>Physiotherapie Musterbeweg</h3><p>Wir bringen Sie wieder in Bewegung</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#0277bd,#013a5c)" aria-hidden="true">PM</span>
+  <div class="body"><span class="ind">Physiotherapie</span><h3>Physiotherapie Musterbeweg</h3><p>Wir bringen Sie wieder in Bewegung</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Beauty & Gesundheit" data-search="zahnarztpraxis dr. muster zahnarztpraxis sanfte zahnmedizin für die ganze familie" href="zahnarztpraxis/">
-  <span class="thumb" style="background:linear-gradient(120deg,#00838f,#00454d)">ZD</span>
-  <span class="body"><span class="ind">Zahnarztpraxis</span><h3>Zahnarztpraxis Dr. Muster</h3><p>Sanfte Zahnmedizin für die ganze Familie</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#00838f,#00454d)" aria-hidden="true">ZD</span>
+  <div class="body"><span class="ind">Zahnarztpraxis</span><h3>Zahnarztpraxis Dr. Muster</h3><p>Sanfte Zahnmedizin für die ganze Familie</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Beauty & Gesundheit" data-search="pflegedienst musterhand ambulanter pflegedienst pflege mit herz – bei ihnen zu hause" href="pflegedienst/">
-  <span class="thumb" style="background:linear-gradient(120deg,#00695c,#00332d)">PM</span>
-  <span class="body"><span class="ind">Ambulanter Pflegedienst</span><h3>Pflegedienst Musterhand</h3><p>Pflege mit Herz – bei Ihnen zu Hause</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#00695c,#00332d)" aria-hidden="true">PM</span>
+  <div class="body"><span class="ind">Ambulanter Pflegedienst</span><h3>Pflegedienst Musterhand</h3><p>Pflege mit Herz – bei Ihnen zu Hause</p><span class="go">Demo ansehen →</span></div></a>
 </div></div>
 <div class="cat-group" data-cat="Dienste & Beratung"><h3 class="cat-title">Dienste & Beratung</h3><div class="cards"><a class="demo-card" data-cat="Dienste & Beratung" data-search="mustersafe security gmbh sicherheitsdienst sicherheit mit verantwortung – seit 2009" href="sicherheitsdienst/">
-  <span class="thumb" style="background:linear-gradient(120deg,#10243e,#060f1c)">MS</span>
-  <span class="body"><span class="ind">Sicherheitsdienst</span><h3>MusterSafe Security GmbH</h3><p>Sicherheit mit Verantwortung – seit 2009</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#10243e,#060f1c)" aria-hidden="true">MS</span>
+  <div class="body"><span class="ind">Sicherheitsdienst</span><h3>MusterSafe Security GmbH</h3><p>Sicherheit mit Verantwortung – seit 2009</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Dienste & Beratung" data-search="musterimmo immobilien immobilienmakler ihr makler für musterstadt und umgebung" href="immobilienmakler/">
-  <span class="thumb" style="background:linear-gradient(120deg,#1f3a5f,#0e1e33)">MI</span>
-  <span class="body"><span class="ind">Immobilienmakler</span><h3>Musterimmo Immobilien</h3><p>Ihr Makler für Musterstadt und Umgebung</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#1f3a5f,#0e1e33)" aria-hidden="true">MI</span>
+  <div class="body"><span class="ind">Immobilienmakler</span><h3>Musterimmo Immobilien</h3><p>Ihr Makler für Musterstadt und Umgebung</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Dienste & Beratung" data-search="steuerkanzlei musterzahl steuerberater steuern verstehen, statt nur zu zahlen" href="steuerberater/">
-  <span class="thumb" style="background:linear-gradient(120deg,#1b4332,#0c241a)">SM</span>
-  <span class="body"><span class="ind">Steuerberater</span><h3>Steuerkanzlei Musterzahl</h3><p>Steuern verstehen, statt nur zu zahlen</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#1b4332,#0c241a)" aria-hidden="true">SM</span>
+  <div class="body"><span class="ind">Steuerberater</span><h3>Steuerkanzlei Musterzahl</h3><p>Steuern verstehen, statt nur zu zahlen</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Dienste & Beratung" data-search="kanzlei musterrecht rechtsanwaltskanzlei ihre kanzlei für arbeits-, miet- und verkehrsrecht" href="rechtsanwalt/">
-  <span class="thumb" style="background:linear-gradient(120deg,#2d3142,#16171f)">KM</span>
-  <span class="body"><span class="ind">Rechtsanwaltskanzlei</span><h3>Kanzlei Musterrecht</h3><p>Ihre Kanzlei für Arbeits-, Miet- und Verkehrsrecht</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#2d3142,#16171f)" aria-hidden="true">KM</span>
+  <div class="body"><span class="ind">Rechtsanwaltskanzlei</span><h3>Kanzlei Musterrecht</h3><p>Ihre Kanzlei für Arbeits-, Miet- und Verkehrsrecht</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Dienste & Beratung" data-search="versicherungsbüro musterschutz versicherungsbüro unabhängige beratung seit 1998" href="versicherungsbuero/">
-  <span class="thumb" style="background:linear-gradient(120deg,#1565c0,#0a3466)">VM</span>
-  <span class="body"><span class="ind">Versicherungsbüro</span><h3>Versicherungsbüro Musterschutz</h3><p>Unabhängige Beratung seit 1998</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#1565c0,#0a3466)" aria-hidden="true">VM</span>
+  <div class="body"><span class="ind">Versicherungsbüro</span><h3>Versicherungsbüro Musterschutz</h3><p>Unabhängige Beratung seit 1998</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Dienste & Beratung" data-search="umzüge musterpack umzugsunternehmen umzüge in musterstadt & ganz deutschland" href="umzugsfirma/">
-  <span class="thumb" style="background:linear-gradient(120deg,#ef6c00,#7a3800)">UM</span>
-  <span class="body"><span class="ind">Umzugsunternehmen</span><h3>Umzüge Musterpack</h3><p>Umzüge in Musterstadt & ganz Deutschland</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#ef6c00,#7a3800)" aria-hidden="true">UM</span>
+  <div class="body"><span class="ind">Umzugsunternehmen</span><h3>Umzüge Musterpack</h3><p>Umzüge in Musterstadt & ganz Deutschland</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Dienste & Beratung" data-search="reinigung musterblank gebäudereinigung gebäudereinigung für firmen & praxen" href="reinigungsfirma/">
-  <span class="thumb" style="background:linear-gradient(120deg,#00897b,#00463f)">RM</span>
-  <span class="body"><span class="ind">Gebäudereinigung</span><h3>Reinigung Musterblank</h3><p>Gebäudereinigung für Firmen & Praxen</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#00897b,#00463f)" aria-hidden="true">RM</span>
+  <div class="body"><span class="ind">Gebäudereinigung</span><h3>Reinigung Musterblank</h3><p>Gebäudereinigung für Firmen & Praxen</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Dienste & Beratung" data-search="architekturbüro musterplan architekturbüro planung für wohnen & gewerbe" href="architekturbuero/">
-  <span class="thumb" style="background:linear-gradient(120deg,#4e342e,#241511)">AM</span>
-  <span class="body"><span class="ind">Architekturbüro</span><h3>Architekturbüro Musterplan</h3><p>Planung für Wohnen & Gewerbe</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#4e342e,#241511)" aria-hidden="true">AM</span>
+  <div class="body"><span class="ind">Architekturbüro</span><h3>Architekturbüro Musterplan</h3><p>Planung für Wohnen & Gewerbe</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Dienste & Beratung" data-search="fotostudio musterbild fotograf & fotostudio porträts, hochzeiten & business-fotografie" href="fotograf/">
-  <span class="thumb" style="background:linear-gradient(120deg,#212121,#000000)">FM</span>
-  <span class="body"><span class="ind">Fotograf & Fotostudio</span><h3>Fotostudio Musterbild</h3><p>Porträts, Hochzeiten & Business-Fotografie</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#212121,#000000)" aria-hidden="true">FM</span>
+  <div class="body"><span class="ind">Fotograf & Fotostudio</span><h3>Fotostudio Musterbild</h3><p>Porträts, Hochzeiten & Business-Fotografie</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Dienste & Beratung" data-search="hochzeitsplanung mustertraum hochzeitsplanung wir planen ihre hochzeit in musterstadt" href="hochzeitsplaner/">
-  <span class="thumb" style="background:linear-gradient(120deg,#ad1457,#560a2c)">HM</span>
-  <span class="body"><span class="ind">Hochzeitsplanung</span><h3>Hochzeitsplanung Mustertraum</h3><p>Wir planen Ihre Hochzeit in Musterstadt</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#ad1457,#560a2c)" aria-hidden="true">HM</span>
+  <div class="body"><span class="ind">Hochzeitsplanung</span><h3>Hochzeitsplanung Mustertraum</h3><p>Wir planen Ihre Hochzeit in Musterstadt</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Dienste & Beratung" data-search="bestattungshaus musterfrieden bestattungsinstitut einfühlsame begleitung seit 1975" href="bestattungsinstitut/">
-  <span class="thumb" style="background:linear-gradient(120deg,#455a64,#263238)">BM</span>
-  <span class="body"><span class="ind">Bestattungsinstitut</span><h3>Bestattungshaus Musterfrieden</h3><p>Einfühlsame Begleitung seit 1975</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#455a64,#263238)" aria-hidden="true">BM</span>
+  <div class="body"><span class="ind">Bestattungsinstitut</span><h3>Bestattungshaus Musterfrieden</h3><p>Einfühlsame Begleitung seit 1975</p><span class="go">Demo ansehen →</span></div></a>
 </div></div>
 <div class="cat-group" data-cat="Handel, Auto & Freizeit"><h3 class="cat-title">Handel, Auto & Freizeit</h3><div class="cards"><a class="demo-card" data-cat="Handel, Auto & Freizeit" data-search="kfz-meisterbetrieb musterwerk kfz-meisterwerkstatt freie werkstatt für alle marken" href="kfz-werkstatt/">
-  <span class="thumb" style="background:linear-gradient(120deg,#263238,#10161a)">KM</span>
-  <span class="body"><span class="ind">Kfz-Meisterwerkstatt</span><h3>Kfz-Meisterbetrieb Musterwerk</h3><p>Freie Werkstatt für alle Marken</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#263238,#10161a)" aria-hidden="true">KM</span>
+  <div class="body"><span class="ind">Kfz-Meisterwerkstatt</span><h3>Kfz-Meisterbetrieb Musterwerk</h3><p>Freie Werkstatt für alle Marken</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Handel, Auto & Freizeit" data-search="autohaus mustermobil autohaus neu- & gebrauchtwagen in musterstadt" href="autohaus/">
-  <span class="thumb" style="background:linear-gradient(120deg,#0d47a1,#062a5e)">AM</span>
-  <span class="body"><span class="ind">Autohaus</span><h3>Autohaus Mustermobil</h3><p>Neu- & Gebrauchtwagen in Musterstadt</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#0d47a1,#062a5e)" aria-hidden="true">AM</span>
+  <div class="body"><span class="ind">Autohaus</span><h3>Autohaus Mustermobil</h3><p>Neu- & Gebrauchtwagen in Musterstadt</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Handel, Auto & Freizeit" data-search="fahrschule musterfahrt fahrschule führerschein in musterstadt" href="fahrschule/">
-  <span class="thumb" style="background:linear-gradient(120deg,#00838f,#00454d)">FM</span>
-  <span class="body"><span class="ind">Fahrschule</span><h3>Fahrschule Musterfahrt</h3><p>Führerschein in Musterstadt</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#00838f,#00454d)" aria-hidden="true">FM</span>
+  <div class="body"><span class="ind">Fahrschule</span><h3>Fahrschule Musterfahrt</h3><p>Führerschein in Musterstadt</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Handel, Auto & Freizeit" data-search="fahrradladen musterkette fahrradladen & werkstatt verkauf, werkstatt & e-bikes" href="fahrradladen/">
-  <span class="thumb" style="background:linear-gradient(120deg,#00695c,#00332d)">FM</span>
-  <span class="body"><span class="ind">Fahrradladen & Werkstatt</span><h3>Fahrradladen Musterkette</h3><p>Verkauf, Werkstatt & E-Bikes</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#00695c,#00332d)" aria-hidden="true">FM</span>
+  <div class="body"><span class="ind">Fahrradladen & Werkstatt</span><h3>Fahrradladen Musterkette</h3><p>Verkauf, Werkstatt & E-Bikes</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Handel, Auto & Freizeit" data-search="reparatur musterchip handy- & pc-reparatur display kaputt? wir reparieren am selben tag." href="handy-pc-reparatur/">
-  <span class="thumb" style="background:linear-gradient(120deg,#283593,#12194d)">RM</span>
-  <span class="body"><span class="ind">Handy- & PC-Reparatur</span><h3>Reparatur Musterchip</h3><p>Display kaputt? Wir reparieren am selben Tag.</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#283593,#12194d)" aria-hidden="true">RM</span>
+  <div class="body"><span class="ind">Handy- & PC-Reparatur</span><h3>Reparatur Musterchip</h3><p>Display kaputt? Wir reparieren am selben Tag.</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Handel, Auto & Freizeit" data-search="tierarztpraxis musterpfote tierarztpraxis für hunde, katzen & kleine heimtiere" href="tierarzt/">
-  <span class="thumb" style="background:linear-gradient(120deg,#4e7a3a,#2a441f)">TM</span>
-  <span class="body"><span class="ind">Tierarztpraxis</span><h3>Tierarztpraxis Musterpfote</h3><p>Für Hunde, Katzen & kleine Heimtiere</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#4e7a3a,#2a441f)" aria-hidden="true">TM</span>
+  <div class="body"><span class="ind">Tierarztpraxis</span><h3>Tierarztpraxis Musterpfote</h3><p>Für Hunde, Katzen & kleine Heimtiere</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Handel, Auto & Freizeit" data-search="tierpension musterfell tierpension & hundeschule urlaub für ihren hund – betreuung mit herz" href="tierpension/">
-  <span class="thumb" style="background:linear-gradient(120deg,#6d4c41,#3a2721)">TM</span>
-  <span class="body"><span class="ind">Tierpension & Hundeschule</span><h3>Tierpension Musterfell</h3><p>Urlaub für Ihren Hund – Betreuung mit Herz</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#6d4c41,#3a2721)" aria-hidden="true">TM</span>
+  <div class="body"><span class="ind">Tierpension & Hundeschule</span><h3>Tierpension Musterfell</h3><p>Urlaub für Ihren Hund – Betreuung mit Herz</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Handel, Auto & Freizeit" data-search="blumenladen musterblüte blumenladen & floristik frische blumen, von hand gebunden" href="blumenladen/">
-  <span class="thumb" style="background:linear-gradient(120deg,#7b1e4f,#42092a)">BM</span>
-  <span class="body"><span class="ind">Blumenladen & Floristik</span><h3>Blumenladen Musterblüte</h3><p>Frische Blumen, von Hand gebunden</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#7b1e4f,#42092a)" aria-hidden="true">BM</span>
+  <div class="body"><span class="ind">Blumenladen & Floristik</span><h3>Blumenladen Musterblüte</h3><p>Frische Blumen, von Hand gebunden</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Handel, Auto & Freizeit" data-search="hotel musterhof hotel & pension familiengeführt seit 1968 – 24 zimmer" href="hotel/">
-  <span class="thumb" style="background:linear-gradient(120deg,#31456b,#182238)">HM</span>
-  <span class="body"><span class="ind">Hotel & Pension</span><h3>Hotel Musterhof</h3><p>Familiengeführt seit 1968 – 24 Zimmer</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#31456b,#182238)" aria-hidden="true">HM</span>
+  <div class="body"><span class="ind">Hotel & Pension</span><h3>Hotel Musterhof</h3><p>Familiengeführt seit 1968 – 24 Zimmer</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Handel, Auto & Freizeit" data-search="ferienwohnungen musterblick ferienwohnungen drei wohnungen mit blick ins grüne" href="ferienwohnungen/">
-  <span class="thumb" style="background:linear-gradient(120deg,#00796b,#003d35)">FM</span>
-  <span class="body"><span class="ind">Ferienwohnungen</span><h3>Ferienwohnungen Musterblick</h3><p>Drei Wohnungen mit Blick ins Grüne</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#00796b,#003d35)" aria-hidden="true">FM</span>
+  <div class="body"><span class="ind">Ferienwohnungen</span><h3>Ferienwohnungen Musterblick</h3><p>Drei Wohnungen mit Blick ins Grüne</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Handel, Auto & Freizeit" data-search="musikschule musterklang musikschule musikunterricht für kinder & erwachsene" href="musikschule/">
-  <span class="thumb" style="background:linear-gradient(120deg,#4527a0,#1d0f4a)">MM</span>
-  <span class="body"><span class="ind">Musikschule</span><h3>Musikschule Musterklang</h3><p>Musikunterricht für Kinder & Erwachsene</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#4527a0,#1d0f4a)" aria-hidden="true">MM</span>
+  <div class="body"><span class="ind">Musikschule</span><h3>Musikschule Musterklang</h3><p>Musikunterricht für Kinder & Erwachsene</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Handel, Auto & Freizeit" data-search="nachhilfeinstitut musterwissen nachhilfeinstitut nachhilfe, die wirkt – klassen 1 bis 13" href="nachhilfe/">
-  <span class="thumb" style="background:linear-gradient(120deg,#283593,#12194d)">NM</span>
-  <span class="body"><span class="ind">Nachhilfeinstitut</span><h3>Nachhilfeinstitut Musterwissen</h3><p>Nachhilfe, die wirkt – Klassen 1 bis 13</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#283593,#12194d)" aria-hidden="true">NM</span>
+  <div class="body"><span class="ind">Nachhilfeinstitut</span><h3>Nachhilfeinstitut Musterwissen</h3><p>Nachhilfe, die wirkt – Klassen 1 bis 13</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Handel, Auto & Freizeit" data-search="kita musterknirpse kindertagesstätte private kita für kinder von 1 bis 6 jahren" href="kita/">
-  <span class="thumb" style="background:linear-gradient(120deg,#fb8c00,#7a4300)">KM</span>
-  <span class="body"><span class="ind">Kindertagesstätte</span><h3>Kita Musterknirpse</h3><p>Private Kita für Kinder von 1 bis 6 Jahren</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#fb8c00,#7a4300)" aria-hidden="true">KM</span>
+  <div class="body"><span class="ind">Kindertagesstätte</span><h3>Kita Musterknirpse</h3><p>Private Kita für Kinder von 1 bis 6 Jahren</p><span class="go">Demo ansehen →</span></div></a>
 <a class="demo-card" data-cat="Handel, Auto & Freizeit" data-search="buchhandlung musterseite buchhandlung ihre buchhandlung in der altstadt" href="buchhandlung/">
-  <span class="thumb" style="background:linear-gradient(120deg,#5d4037,#2b1c15)">BM</span>
-  <span class="body"><span class="ind">Buchhandlung</span><h3>Buchhandlung Musterseite</h3><p>Ihre Buchhandlung in der Altstadt</p><span class="go">Demo ansehen →</span></span></a>
+  <span class="thumb" style="background:linear-gradient(120deg,#5d4037,#2b1c15)" aria-hidden="true">BM</span>
+  <div class="body"><span class="ind">Buchhandlung</span><h3>Buchhandlung Musterseite</h3><p>Ihre Buchhandlung in der Altstadt</p><span class="go">Demo ansehen →</span></div></a>
 </div></div>
 
-  <p class="noresult" id="noresult">Keine Beispielseite gefunden – versuchen Sie ein anderes Stichwort.</p>
+  <p class="noresult" id="noresult">Keine Beispielseite gefunden — versuchen Sie ein anderes Stichwort.</p>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <p class="kicker">Häufige Fragen</p><h2>Gut zu wissen, bevor Sie anfragen</h2>
+  <div class="faq">
+    <details><summary>Was kostet eine Homepage?</summary><p>Eine neue Homepage oder der Neuaufbau Ihrer alten Seite kostet bei uns ab 249 € einmalig. Die Einrichtung Ihres Google-Unternehmensprofils gibt es ab 99 €, die laufende Betreuung ab 79 € im Monat. Ihren genauen Festpreis nennen wir Ihnen vorab schriftlich im Angebot — erst wenn Sie das Angebot bestätigen, wird es kostenpflichtig.</p></details>
+    <details><summary>Wie lange dauert es?</summary><p>Das hängt vom Umfang ab. Einen ersten Entwurf Ihrer Seite sehen Sie in der Regel innerhalb weniger Tage nach Ihrer Anfrage über einen Vorschau-Link. Den konkreten Zeitrahmen nennen wir Ihnen vorab im Angebot — live geht Ihre Seite erst nach Ihrer Freigabe.</p></details>
+    <details><summary>Was braucht ihr von mir?</summary><p>Nicht viel: kurze Angaben zu Ihrer Firma und Ihren Leistungen. Logo und Fotos sind willkommen, falls vorhanden — wenn nicht, helfen wir weiter. Alles Weitere klären wir schriftlich per E-Mail, Sie müssen nichts vorbereiten und nirgends anrufen.</p></details>
+    <details><summary>Was ist der kostenlose Profil-Check?</summary><p>Wir sehen uns Ihr Google-Unternehmensprofil genau an: Sind Daten, Kategorie, Öffnungszeiten, Fotos und Leistungen vollständig und korrekt? Sie erhalten per E-Mail eine ehrliche Einschätzung, was fehlt und was sich verbessern lässt. Der Check ist kostenlos und unverbindlich — ob Sie danach etwas bei uns beauftragen, entscheiden allein Sie.</p></details>
+    <details><summary>Wie läuft die Betreuung — und wie kann ich kündigen?</summary><p>In der Betreuung halten wir Ihr Google-Profil und Ihre Homepage aktuell, beantworten neue Bewertungen und pflegen Daten und Fotos; dazu gibt es einen kurzen Monatsbericht per E-Mail. Die Betreuung kostet ab 79 € im Monat, hat keine Mindestlaufzeit und ist monatlich kündbar — formlos per E-Mail.</p></details>
+    <details><summary>Schaltet ihr auch Werbung?</summary><p>Nein. Wir schalten keine Werbeanzeigen und keine Kampagnen. Wir erstellen Ihre Homepage und pflegen Ihr Google-Profil — mit vollständigen, korrekten und aktuellen Daten. Und ehrlich: Ein bestimmtes Ranking bei Google kann niemand seriös versprechen. Das tun wir auch nicht.</p></details>
+  </div>
+</div></section>
+
+<section class="alt" id="bestellen"><div class="wrap">
+  <p class="kicker">Jetzt bestellen</p><h2>Anfrage stellen — unverbindlich</h2>
+  <p class="lead">Füllen Sie kurz das Formular aus. Sie erhalten von uns per E-Mail eine ehrliche Einschätzung und ein schriftliches Angebot mit Festpreis.</p>
+  <div class="order-wrap">
+    <form class="order" method="POST" action="https://formsubmit.co/6781594a845e55374d9a3efd9e7619ab">
+      <h3 style="margin-bottom:4px">Ihre Anfrage</h3>
+      <label for="o-firma">Firma <span class="req" aria-hidden="true">*</span></label>
+      <input type="text" id="o-firma" name="Firma" required aria-required="true" placeholder="z. B. Musterfirma GmbH">
+      <label for="o-person">Ansprechpartner <span class="req" aria-hidden="true">*</span></label>
+      <input type="text" id="o-person" name="Ansprechpartner" required aria-required="true" placeholder="Ihr Name">
+      <label for="o-mail">E-Mail <span class="req" aria-hidden="true">*</span></label>
+      <input type="email" id="o-mail" name="E-Mail" required aria-required="true" placeholder="name@firma.de">
+      <label for="o-tel">Telefon <span class="opt">(optional)</span></label>
+      <input type="tel" id="o-tel" name="Telefon" placeholder="Für Rückfragen, nur wenn Sie möchten">
+      <label for="o-paket">Was dürfen wir für Sie tun? <span class="req" aria-hidden="true">*</span></label>
+      <select id="o-paket" name="Paket" required aria-required="true">
+        <option value="Kostenloser Profil-Check">Kostenloser Profil-Check</option>
+        <option value="Neue Homepage erstellen">Neue Homepage erstellen (ab 249 €)</option>
+        <option value="Alte Homepage neu aufbauen (Relaunch)">Alte Homepage neu aufbauen — Relaunch (ab 249 €)</option>
+        <option value="Google-Profil einrichten &amp; pflegen">Google-Profil einrichten &amp; pflegen (ab 99 €)</option>
+        <option value="Laufende Betreuung">Laufende Betreuung (ab 79 €/Monat)</option>
+        <option value="Noch unsicher – Beratung gewünscht">Noch unsicher — Beratung gewünscht</option>
+      </select>
+      <label for="o-msg">Ihre Nachricht <span class="opt">(optional)</span></label>
+      <textarea id="o-msg" name="Nachricht" rows="5" placeholder="Beschreiben Sie kurz Ihr Vorhaben — z. B. Branche, bisherige Homepage, Wünsche."></textarea>
+      <div class="hint"><b>Unverbindliche Anfrage</b> — Sie erhalten ein Angebot per E-Mail, erst nach Ihrer Bestätigung wird es kostenpflichtig.</div>
+      <input type="hidden" name="_subject" value="Neue Anfrage über die Homepage (lotayo)">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="https://cyberdrache7.github.io/Lotayo/?bestellt=1#bestellen">
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+      <button type="submit">Anfrage absenden</button>
+      <p style="font-size:.78rem;color:#71808f;margin-top:10px">Mit dem Absenden stimmen Sie zu, dass wir Ihre Angaben zur Beantwortung Ihrer Anfrage verwenden. Felder mit * sind Pflichtfelder.</p>
+    </form>
+    <div class="danke" id="danke-bestellung" role="status"><b>Vielen Dank für Ihre Anfrage!</b><br>Sie ist bei uns eingegangen. Sie erhalten in Kürze eine Antwort per E-Mail — mit ehrlicher Einschätzung und, wenn es passt, einem schriftlichen Angebot.</div>
+  </div>
 </div></section>
 
 <section id="bewertungen"><div class="wrap">
   <p class="kicker">Bewertungen</p><h2>Das sagen unsere Kunden</h2>
   <div class="review-grid">
     <div>
-      <div class="empty-note"><b>Noch keine Bewertungen.</b><br>Unsere ersten Kundenprojekte laufen gerade – hier erscheinen bald echte Kundenstimmen. Jede Bewertung wird von uns vor der Veröffentlichung geprüft. Ungeprüfte oder gekaufte Bewertungen gibt es bei uns nicht.</div>
-      <div class="danke" id="danke"><b>Vielen Dank für Ihre Bewertung!</b><br>Sie ist bei uns eingegangen und wird nach kurzer Prüfung hier veröffentlicht.</div>
+      <div class="empty-note"><b>Noch keine Bewertungen.</b><br>Unsere ersten Kundenprojekte laufen gerade — hier erscheinen bald echte Kundenstimmen. Jede Bewertung wird von uns vor der Veröffentlichung geprüft. Ungeprüfte oder gekaufte Bewertungen gibt es bei uns nicht.</div>
+      <div class="danke" id="danke" role="status"><b>Vielen Dank für Ihre Bewertung!</b><br>Sie ist bei uns eingegangen und wird nach kurzer Prüfung hier veröffentlicht.</div>
     </div>
     <form class="review" method="POST" action="https://formsubmit.co/6781594a845e55374d9a3efd9e7619ab">
       <h3 style="margin-bottom:4px">Bewertung abgeben</h3>
-      <p style="font-size:.9rem;color:#54687e">Sie haben mit uns gearbeitet oder sich unsere Beispiele angesehen? Wir freuen uns über Ihre ehrliche Meinung.</p>
-      <label>Ihre Bewertung *</label>
+      <p style="font-size:.9rem;color:#a9bccb">Sie haben mit uns gearbeitet oder sich unsere Beispiele angesehen? Wir freuen uns über Ihre ehrliche Meinung.</p>
+      <label>Ihre Bewertung <span class="req" aria-hidden="true">*</span></label>
       <div class="stars-input">
         <input type="radio" id="st5" name="Sterne" value="5" required><label for="st5" title="5 Sterne – ausgezeichnet">★</label>
         <input type="radio" id="st4" name="Sterne" value="4"><label for="st4" title="4 Sterne – gut">★</label>
@@ -303,16 +429,16 @@ footer.site .demo-note{border-top:1px solid rgba(255,255,255,.10);margin-top:20p
         <input type="radio" id="st2" name="Sterne" value="2"><label for="st2" title="2 Sterne – ausbaufähig">★</label>
         <input type="radio" id="st1" name="Sterne" value="1"><label for="st1" title="1 Stern – nicht zufrieden">★</label>
       </div>
-      <label for="r-name">Ihr Name *</label>
-      <input type="text" id="r-name" name="Name" required placeholder="z. B. Max Mustermann">
-      <label for="r-firma">Firma (optional)</label>
+      <label for="r-name">Ihr Name <span class="req" aria-hidden="true">*</span></label>
+      <input type="text" id="r-name" name="Name" required aria-required="true" placeholder="z. B. Max Mustermann">
+      <label for="r-firma">Firma <span class="opt">(optional)</span></label>
       <input type="text" id="r-firma" name="Firma" placeholder="z. B. Musterfirma GmbH">
-      <label for="r-text">Ihre Bewertung *</label>
-      <textarea id="r-text" name="Bewertung" rows="5" required placeholder="Wie war Ihre Erfahrung mit lotayo Webdesign?"></textarea>
-      <input type="hidden" name="_subject" value="Neue Bewertung für lotayo Webdesign">
+      <label for="r-text">Ihre Bewertung <span class="req" aria-hidden="true">*</span></label>
+      <textarea id="r-text" name="Bewertung" rows="5" required aria-required="true" placeholder="Wie war Ihre Erfahrung mit lotayo?"></textarea>
+      <input type="hidden" name="_subject" value="Neue Bewertung für lotayo">
       <input type="hidden" name="_template" value="table">
       <input type="hidden" name="_next" value="https://cyberdrache7.github.io/Lotayo/?danke=1#bewertungen">
-      <input type="text" name="_honey" style="display:none">
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
       <button type="submit">Bewertung absenden</button>
       <p style="font-size:.78rem;color:#71808f;margin-top:10px">Mit dem Absenden stimmen Sie zu, dass Ihre Bewertung nach Prüfung auf dieser Seite veröffentlicht werden darf. Ihre Daten werden nur dafür verwendet.</p>
     </form>
@@ -321,11 +447,16 @@ footer.site .demo-note{border-top:1px solid rgba(255,255,255,.10);margin-top:20p
 
 <section class="alt" id="kontakt"><div class="wrap">
   <p class="kicker">Kontakt</p><h2>Sprechen wir über Ihre Homepage</h2>
-  <p class="lead">Schreiben Sie uns einfach eine E-Mail an <b>theile.tobias.business@gmail.com</b> – schildern Sie kurz Ihr Vorhaben, wir melden uns mit einem ehrlichen Vorschlag und einem transparenten Preis. Ganz unverbindlich.</p>
+  <p class="lead">Schreiben Sie uns einfach eine E-Mail an <b><a href="mailto:theile.tobias.business@gmail.com" style="color:#ffb400">theile.tobias.business@gmail.com</a></b> — schildern Sie kurz Ihr Vorhaben, wir melden uns mit einem ehrlichen Vorschlag und einem transparenten Festpreis. Ganz unverbindlich.</p>
+  <div class="cta-band" style="margin-top:30px">
+    <div><h2>Oder starten Sie mit dem kostenlosen Check</h2><p>Wir prüfen Ihr Google-Profil und schicken Ihnen unsere ehrliche Einschätzung per E-Mail — kostenlos und ohne Verpflichtung.</p></div>
+    <a class="btn btn-a" href="#bestellen" data-paket="Kostenloser Profil-Check">Profil-Check anfordern</a>
+  </div>
 </div></section>
 
 <footer class="site"><div class="wrap">
-  <b>lotayo Webdesign</b> – Homepages & Google-Profil-Betreuung für lokale Unternehmen.
+  <b>lotayo</b> — Homepages &amp; Google-Profil-Pflege für lokale Unternehmen.
+  <nav><a href="#leistungen">Leistungen</a><a href="#ablauf">Ablauf</a><a href="#beispiele">Beispiele</a><a href="#bestellen">Bestellen</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
   <p class="demo-note">Hinweis: Alle auf dieser Seite verlinkten Beispiel-Homepages zeigen fiktive Unternehmen. Namen, Bewertungen und Angaben auf den Demo-Seiten sind Beispiele und stellen keine echten Firmen dar.</p>
 </div></footer>
 
@@ -351,7 +482,15 @@ document.querySelectorAll('.chip').forEach(function(ch){
     ch.classList.add('on'); cat=ch.dataset.cat; filtern();
   });
 });
-if(new URLSearchParams(location.search).get('danke')==='1'){document.getElementById('danke').style.display='block';}
+document.querySelectorAll('[data-paket]').forEach(function(el){
+  el.addEventListener('click',function(){
+    var s=document.getElementById('o-paket');
+    if(s){s.value=el.getAttribute('data-paket');}
+  });
+});
+var qs=new URLSearchParams(location.search);
+if(qs.get('danke')==='1'){document.getElementById('danke').style.display='block';}
+if(qs.get('bestellt')==='1'){document.getElementById('danke-bestellung').style.display='block';}
 </script>
 </body>
 </html>

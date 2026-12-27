@@ -26,7 +26,7 @@
   /* ---------- Scroll-Reveal ---------- */
   var SEL = '.svc li, .rev, .sec-head, .spec-list, .about-facts, .map, .hours,' +
             ' form.demo-form, .cinfo, .card, .step, .demo-card, .cat-title,' +
-            ' form.review, .empty-note, .stat';
+            ' form.review, form.order, .faq details, .cta-band, .empty-note, .stat';
   var els = Array.prototype.slice.call(document.querySelectorAll(SEL));
   els.forEach(function (el, i) {
     el.classList.add('rv');
