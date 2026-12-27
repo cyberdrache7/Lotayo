@@ -1,0 +1,88 @@
+/* ============================================================
+   lotayo Webdesign – FX-Layer "2049"
+   Gemeinsame Bewegungs-, Zoom- und Glow-Effekte für die
+   Übersichts-Seite und alle 50 Demo-Homepages.
+   Nur transform/opacity-Animationen (performant), keine Assets.
+   Farben kommen aus den Seiten-Variablen --c1 / --c2 / --dk.
+   ============================================================ */
+
+/* ---------- Scroll-Reveal (Klasse .rv wird per JS gesetzt) ---------- */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .85s cubic-bezier(.22,.61,.21,1),transform .85s cubic-bezier(.22,.61,.21,1)}
+.rv.rv-in{opacity:1;transform:none}
+/* Layout 7: versetzte Bewertungskarte behält ihren Offset */
+body.lay-7 .rev.rv-in{transform:translateY(14px)}
+@media(max-width:860px){body.lay-7 .rev.rv-in{transform:none}}
+/* Nach dem Reveal darf der Tilt auf der Übersicht schneller reagieren */
+.demo-card.rv-in{transition:transform .25s ease-out,box-shadow .3s ease,border-color .3s ease,opacity .85s ease}
+
+/* ---------- Hero: Einblendung gestaffelt ---------- */
+@keyframes fx-rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.hero .kicker{animation:fx-rise .8s cubic-bezier(.22,.61,.21,1) both}
+.hero h1{animation:fx-rise .9s cubic-bezier(.22,.61,.21,1) .08s both}
+.hero p{animation:fx-rise .9s cubic-bezier(.22,.61,.21,1) .18s both}
+.hero-cta,.hero .cta{animation:fx-rise .9s cubic-bezier(.22,.61,.21,1) .3s both}
+.hero-badges{animation:fx-rise .9s cubic-bezier(.22,.61,.21,1) .42s both}
+.hero .stats{animation:fx-rise .9s cubic-bezier(.22,.61,.21,1) .5s both}
+
+/* ---------- Hero: Ken-Burns-Zoom auf der Farbfläche ---------- */
+body.demo .hero{isolation:isolate}
+body.demo .hero::before{content:'';position:absolute;inset:-14%;background:inherit;z-index:-1;will-change:transform;animation:fx-kenburns 28s ease-in-out infinite alternate}
+@keyframes fx-kenburns{from{transform:scale(1) translate(0,0)}to{transform:scale(1.15) translate(-1.6%,1.6%)}}
+body.demo .hero .wrap{position:relative;z-index:1}
+body.demo .hero-visual{overflow:hidden}
+body.demo .hero-visual::before{content:'';position:absolute;inset:-14%;background:inherit;will-change:transform;animation:fx-kenburns 24s ease-in-out infinite alternate-reverse}
+body.demo .hero-visual .big-mono{position:relative;z-index:1;transition:transform .8s cubic-bezier(.22,.61,.21,1)}
+body.demo .hero-visual:hover .big-mono{transform:scale(1.08)}
+
+/* ---------- Typo-Boost & Glow im Hero ---------- */
+body.demo .hero h1{font-size:clamp(2.15rem,5.4vw,3.45rem);letter-spacing:-.015em;text-shadow:0 6px 34px rgba(0,0,0,.28)}
+body.lay-3 .hero h1,body.lay-5 .hero h1{text-shadow:none}
+
+/* ---------- Buttons: Hover-Glow & Shift ---------- */
+.btn{transition:transform .35s ease,box-shadow .35s ease,filter .35s ease,background .35s ease,color .35s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(5,15,25,.30),0 0 24px -4px var(--c2,#ffb400)}
+.btn-a:hover{filter:brightness(1.07)}
+.head-tel{transition:transform .3s ease,box-shadow .3s ease,filter .3s ease}
+.head-tel:hover{transform:translateY(-1px);filter:brightness(1.08);box-shadow:0 8px 22px rgba(5,15,25,.25),0 0 18px -4px var(--c2,#ffb400)}
+form.demo-form button,form.review button{transition:transform .3s ease,box-shadow .3s ease,filter .3s ease}
+form.demo-form button:hover,form.review button:hover{transform:translateY(-2px);filter:brightness(1.07);box-shadow:0 10px 26px rgba(5,15,25,.28),0 0 20px -4px var(--c2,#ffb400)}
+
+/* ---------- Karten: Lift, Schatten, Hover-Zoom ---------- */
+.svc li,.rev,.card,.step{transition:transform .45s cubic-bezier(.22,.61,.21,1),box-shadow .45s ease,border-color .45s ease}
+.svc li:hover,.rev:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(8,22,38,.16);border-color:var(--c1,#17608f)}
+body.lay-7 .rev:nth-child(2):hover{transform:translateY(8px)}
+body.lay-5 .svc li:hover,body.lay-5 .rev:hover{transform:none;box-shadow:none;border-color:transparent}
+.svc .ic{transition:transform .45s cubic-bezier(.22,.61,.21,1),box-shadow .45s ease}
+.svc li:hover .ic{transform:scale(1.12) rotate(-4deg);box-shadow:0 8px 20px rgba(8,22,38,.25),0 0 16px -2px var(--c2,#ffb400)}
+.spec-list{transition:box-shadow .45s ease}
+.spec-list:hover{box-shadow:0 14px 30px rgba(8,22,38,.10)}
+.about-facts{transition:transform .45s cubic-bezier(.22,.61,.21,1),box-shadow .45s ease}
+.about-facts:hover{box-shadow:0 18px 36px rgba(8,22,38,.22)}
+.map svg{animation:fx-pin 2.8s ease-in-out infinite}
+@keyframes fx-pin{0%,100%{transform:scale(1)}50%{transform:scale(1.14)}}
+.monogram{transition:transform .4s cubic-bezier(.22,.61,.21,1),box-shadow .4s ease}
+.logo:hover .monogram{transform:rotate(-6deg) scale(1.08);box-shadow:0 8px 20px rgba(8,22,38,.25)}
+
+/* ---------- Übersicht: Karten-Zoom & Tiefen-Tilt ---------- */
+.demo-card .thumb{transition:transform .6s cubic-bezier(.22,.61,.21,1)}
+.demo-card:hover .thumb{transform:translateZ(18px) scale(1.07)}
+.demo-card{transform-style:preserve-3d;will-change:transform}
+.demo-card .thumb,.demo-card .body{transform:translateZ(18px)}
+
+/* ---------- Sticky-Header: Glas & Schatten beim Scrollen ---------- */
+.site-head{backdrop-filter:blur(12px) saturate(1.5);-webkit-backdrop-filter:blur(12px) saturate(1.5);background:rgba(255,255,255,.88);transition:box-shadow .4s ease}
+body.lay-2 .site-head{background:rgba(15,20,26,.86)}
+body.lay-3 .site-head{background:rgba(250,247,241,.88)}
+.site-head.scrolled{box-shadow:0 12px 32px rgba(5,15,25,.18)}
+header.top.scrolled{box-shadow:0 14px 38px rgba(0,0,0,.55)}
+
+/* ---------- Auswahl & Fokus ---------- */
+::selection{background:var(--c2,#ffb400);color:#10151c}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--c1,#17608f);outline-offset:2px}
+
+/* ---------- Reduced Motion: alles ruhig ---------- */
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .rv{opacity:1!important;transform:none!important}
+  body.lay-7 .rev.rv-in{transform:none!important}
+}
