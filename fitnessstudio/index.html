@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fitnessstudio Musterkraft – Fitnessstudio in Musterstadt</title>
+<meta name="description" content="Trainiere, wann du willst – 24/7 geöffnet. Fitnessstudio in Musterstadt – Leistungen, Bewertungen und Kontakt.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;color:#1d2733;line-height:1.6;background:#fff}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.2}
+img,svg{vertical-align:middle}
+a{text-decoration:none;color:inherit}
+.site-head{position:sticky;top:0;z-index:50;background:#fff;box-shadow:0 1px 8px rgba(0,0,0,.08)}
+.head-in{display:flex;align-items:center;gap:18px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.12rem}
+.monogram{width:40px;height:40px;border-radius:10px;background:#c62828;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.05rem;flex:none}
+.logo small{display:block;font-weight:400;font-size:.72rem;color:#5b6b7a;letter-spacing:.02em}
+nav.main{margin-left:auto;display:flex;gap:22px;font-size:.95rem}
+nav.main a{opacity:.85}nav.main a:hover{opacity:1;color:#c62828}
+.head-tel{margin-left:8px;display:inline-flex;align-items:center;gap:7px;background:#c62828;color:#fff;padding:8px 14px;border-radius:8px;font-weight:600;font-size:.9rem}
+.hero{background:linear-gradient(120deg,#c62828,#5f0f0f);color:#fff;padding:74px 0 66px;position:relative;overflow:hidden}
+.hero .kicker{text-transform:uppercase;letter-spacing:.16em;font-size:.78rem;opacity:.85;font-weight:600}
+.hero h1{font-size:2.7rem;margin:12px 0 14px;max-width:640px}
+.hero p{font-size:1.13rem;max-width:560px;opacity:.94}
+.hero-cta{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:9px;font-weight:700;font-size:.98rem}
+.btn-a{background:#212121;color:#14202b}
+.btn-b{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.5)}
+.hero-visual{display:none}
+.hero-badges{margin-top:26px;display:flex;gap:18px;flex-wrap:wrap;font-size:.9rem;opacity:.95}
+.hero-badges span{display:inline-flex;gap:6px;align-items:center}
+section{padding:64px 0}
+.sec-head{max-width:640px;margin-bottom:34px}
+.sec-head .kicker{text-transform:uppercase;letter-spacing:.15em;font-size:.75rem;color:#c62828;font-weight:700}
+.sec-head h2{font-size:2rem;margin:8px 0 10px}
+.alt{background:#f4f6f8}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;list-style:none}
+.svc li{background:#fff;border:1px solid #e3e9ee;border-radius:12px;padding:22px}
+.svc .ic{width:44px;height:44px;border-radius:10px;background:#c62828;color:#fff;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.svc h3{font-size:1.05rem;margin-bottom:6px}
+.svc p{font-size:.93rem;color:#43536a}
+.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:34px;align-items:start}
+.about-facts{background:#5f0f0f;color:#fff;border-radius:12px;padding:26px}
+.about-facts h3{margin-bottom:14px;font-size:1.05rem}
+.about-facts li{list-style:none;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.16);display:flex;justify-content:space-between;gap:14px;font-size:.93rem}
+.about-facts li:last-child{border-bottom:none}
+.about-facts b{white-space:nowrap}
+.spec-list{border:1px solid #e3e9ee;border-radius:12px;overflow:hidden}
+.spec-list div{display:flex;justify-content:space-between;gap:16px;padding:15px 20px;background:#fff}
+.spec-list div:nth-child(even){background:#f7f9fa}
+.spec-list span:last-child{font-weight:700;color:#c62828;white-space:nowrap}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rev{background:#fff;border:1px solid #e3e9ee;border-radius:12px;padding:22px}
+.rev .stars{color:#f5a623;letter-spacing:2px}
+.rev p{font-size:.95rem;margin:10px 0 12px;color:#33465c}
+.rev footer{font-weight:700;font-size:.9rem}
+.rev footer small{display:block;font-weight:400;color:#71808f}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:30px;align-items:start}
+.cinfo p{display:flex;gap:10px;align-items:flex-start;margin-bottom:14px;font-size:.97rem}
+.cinfo .ic{color:#c62828;flex:none;margin-top:2px}
+.hours{margin-top:8px;background:#f4f6f8;border-radius:10px;padding:16px 18px}
+.hours h3{font-size:.98rem;margin-bottom:8px}
+.hours li{list-style:none;display:flex;justify-content:space-between;gap:12px;padding:5px 0;font-size:.9rem;border-bottom:1px dashed #d5dde3}
+.hours li:last-child{border-bottom:none}
+.map{margin-top:20px;height:180px;border-radius:12px;background:repeating-linear-gradient(0deg,#e8eef2 0 1px,transparent 1px 36px),repeating-linear-gradient(90deg,#e8eef2 0 1px,transparent 1px 36px),#f2f6f9;position:relative;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px;color:#c62828;border:1px solid #dde5ea}
+.map small{color:#5b6b7a}
+form.demo-form{background:#fff;border:1px solid #e3e9ee;border-radius:12px;padding:24px}
+form.demo-form label{display:block;font-size:.86rem;font-weight:600;margin:12px 0 5px}
+form.demo-form input,form.demo-form textarea{width:100%;padding:11px 12px;border:1px solid #c9d4dc;border-radius:8px;font:inherit;font-size:.95rem;background:#fbfcfd}
+form.demo-form button{margin-top:18px;width:100%;padding:13px;border:none;border-radius:9px;background:#c62828;color:#fff;font-weight:700;font-size:1rem;cursor:pointer}
+.form-note{font-size:.78rem;color:#71808f;margin-top:10px}
+.site-foot{background:#5f0f0f;color:#dbe4ec;padding:44px 0 30px;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:28px;font-size:.92rem}
+.site-foot h4{color:#fff;margin-bottom:10px;font-size:1rem}
+.site-foot a{opacity:.85}.site-foot a:hover{opacity:1}
+.demo-note{margin-top:28px;border-top:1px solid rgba(255,255,255,.18);padding-top:16px;font-size:.8rem;opacity:.75}
+.backlink{display:inline-block;margin-bottom:14px;font-size:.85rem;opacity:.85}
+@media(max-width:860px){
+ .svc,.revs{grid-template-columns:1fr 1fr}
+ .about-grid,.contact-grid,.foot-grid{grid-template-columns:1fr}
+ nav.main{display:none}
+ .hero h1{font-size:2.05rem}
+ section{padding:46px 0}
+}
+@media(max-width:540px){.svc,.revs{grid-template-columns:1fr}.head-tel span{display:none}}
+
+</style>
+</head>
+<body>
+<header class="site-head"><div class="wrap head-in">
+  <a class="logo" href="#"><span class="monogram">FM</span><span>Fitnessstudio Musterkraft<small>Trainiere, wann du willst – 24/7 geöffnet</small></span></a>
+  <nav class="main"><a href="#leistungen">Leistungen</a><a href="#ueber-uns">Über uns</a><a href="#bewertungen">Bewertungen</a><a href="#kontakt">Kontakt</a></nav>
+  <a class="head-tel" href="tel:+4901234567890"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.5 2.9.7a2 2 0 0 1 1.6 2z"/></svg><span>01234 567890</span></a>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div class="hero-txt">
+    <p class="kicker">Fitnessstudio · Musterstadt</p>
+    <h1>Stärker als gestern.</h1>
+    <p>Moderne Geräte, Kurse für jedes Level und Trainer, die dich wirklich betreuen – ohne Vertragsfallen und mit kostenlosem Probetraining.</p>
+    <div class="hero-cta">
+      <a class="btn btn-a" href="#kontakt"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg> Termin anfragen</a>
+      <a class="btn btn-b" href="#leistungen">Unsere Leistungen</a>
+    </div>
+    <div class="hero-badges">
+      <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Meisterbetrieb</span>
+      <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg> Top bewertet</span>
+      <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Schnelle Termine</span>
+    </div>
+  </div>
+  <div class="hero-visual" aria-hidden="true"><span class="big-mono">FM</span></div>
+</div></section>
+
+<section id="leistungen"><div class="wrap">
+  <div class="sec-head"><p class="kicker">Leistungen</p><h2>Das können Sie von uns erwarten</h2><p>Transparent, zuverlässig und in geprüfter Qualität – lernen Sie unser Angebot kennen.</p></div>
+  <ul class="svc"><li><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><h3>Krafttraining</h3><p>Große Freihantelzone und moderne Geräte auf 1.200 m².</p></li>
+<li><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7z"/></svg></span><h3>Kurse</h3><p>Über 40 Kurse pro Woche – von Yoga bis Spinning.</p></li>
+<li><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="m9 11.5 2 2 4-4"/></svg></span><h3>Personal Training</h3><p>Dein persönlicher Plan und ein Trainer, der dich pusht.</p></li>
+<li><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg></span><h3>Ernährungsberatung</h3><p>Ehrliche Pläne, die in deinen Alltag passen.</p></li>
+<li><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span><h3>Sauna & Regeneration</h3><p>Nach dem Training entspannen in unserer Sauna.</p></li>
+<li><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span><h3>Probetraining</h3><p>Kostenlos und unverbindlich – einfach vorbeikommen.</p></li></ul>
+</div></section>
+
+<section class="alt" id="ueber-uns"><div class="wrap">
+  <div class="sec-head"><p class="kicker">Über uns</p><h2>Fitnessstudio Musterkraft</h2></div>
+  <div class="about-grid">
+    <div><p>Musterkraft ist ein inhabergeführtes Studio – keine Kette, keine Hotline, keine versteckten Gebühren. Unsere Trainer sind zertifiziert und auf der Fläche ansprechbar. Monatlich kündbar nach der Startphase, weil wir lieber mit Leistung überzeugen als mit Vertragslaufzeiten.</p>
+    <p style="margin-top:14px">Überzeugen Sie sich selbst – rufen Sie uns an oder schreiben Sie uns über das Kontaktformular. Wir melden uns in der Regel noch am selben Werktag zurück.</p></div>
+    <aside class="about-facts"><h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Öffnungszeiten</h3><ul><li><span>Montag – Sonntag</span><b>0:00 – 24:00 Uhr (24/7)</b></li>
+<li><span>Betreute Zeiten</span><b>Mo – Fr 9:00 – 21:00 Uhr</b></li>
+<li><span>Kurse</span><b>laut Kursplan</b></li></ul></aside>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head"><p class="kicker">Tarife (Auszug)</p><h2>Transparente Preise & Infos</h2></div>
+  <div class="spec-list"><div><span>Monatskarte flexibel</span><span>39,90 € / Monat</span></div>
+<div><span>Jahreskarte</span><span>29,90 € / Monat</span></div>
+<div><span>10er-Karte Kurse</span><span>99 €</span></div>
+<div><span>Probetraining</span><span>kostenlos</span></div></div>
+</div></section>
+
+<section class="alt" id="bewertungen"><div class="wrap">
+  <div class="sec-head"><p class="kicker">Bewertungen</p><h2>Das sagen unsere Kunden</h2></div>
+  <div class="revs"><blockquote class="rev"><span class="stars" aria-label="5 von 5 Sternen"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg></span><p>„Ich fühle mich hier bestens aufgehoben. Ehrliche Beratung, keine Verkaufsmasche, tolles Ergebnis.“</p><footer>Sabine K.<small>Bewertung eines Kunden (Beispiel)</small></footer></blockquote>
+<blockquote class="rev"><span class="stars" aria-label="5 von 5 Sternen"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg></span><p>„Termin online gebucht, keine Wartezeit, super freundlich. Genau so muss das sein.“</p><footer>Melanie F.<small>Bewertung eines Kunden (Beispiel)</small></footer></blockquote>
+<blockquote class="rev"><span class="stars" aria-label="4 von 5 Sternen"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></svg></span><p>„Kompetent und geduldig – auch meine Fragen wurden ernst genommen. Klare Empfehlung.“</p><footer>Herr Yilmaz<small>Bewertung eines Kunden (Beispiel)</small></footer></blockquote></div>
+  <p style="margin-top:16px;font-size:.88rem;color:#71808f">So könnten Ihre Kunden Sie bewerten – auf Wunsch bauen wir eine echte Sterne-Bewertung direkt in Ihre Homepage ein.</p>
+</div></section>
+
+<section id="kontakt"><div class="wrap">
+  <div class="sec-head"><p class="kicker">Kontakt</p><h2>Schreiben Sie uns oder rufen Sie an</h2></div>
+  <div class="contact-grid">
+    <div class="cinfo">
+      <p><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span><span><b>Fitnessstudio Musterkraft</b><br>Musterstraße 12 · 12345 Musterstadt</span></p>
+      <p><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.5 2.9.7a2 2 0 0 1 1.6 2z"/></svg></span><span>01234 567890</span></p>
+      <p><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span><span>kontakt@beispiel.de</span></p>
+      <div class="hours"><h3>Öffnungszeiten</h3><ul><li><span>Montag – Sonntag</span><span>0:00 – 24:00 Uhr (24/7)</span></li>
+<li><span>Betreute Zeiten</span><span>Mo – Fr 9:00 – 21:00 Uhr</span></li>
+<li><span>Kurse</span><span>laut Kursplan</span></li></ul></div>
+      <div class="map"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><b>Google-Maps-Karte</b><small>Platzhalter – die Karte wird beim Livegang Ihrer echten Homepage hier eingebunden.</small></div>
+    </div>
+    <form class="demo-form" action="#" method="post" onsubmit="return false;">
+      <h3>Nachricht senden</h3>
+      <label for="f-name">Ihr Name *</label><input id="f-name" type="text" placeholder="Max Mustermann" required>
+      <label for="f-mail">E-Mail oder Telefon *</label><input id="f-mail" type="text" placeholder="Wie erreichen wir Sie?" required>
+      <label for="f-msg">Ihre Nachricht *</label><textarea id="f-msg" rows="5" placeholder="Worum geht es?" required></textarea>
+      <button type="submit">Nachricht senden</button>
+      <p class="form-note">Demo-Formular dieser Beispielseite – in Ihrer echten Homepage kommen die Nachrichten direkt in Ihrem E-Mail-Postfach an.</p>
+    </form>
+  </div>
+</div></section>
+
+<footer class="site-foot"><div class="wrap">
+  <a class="backlink" href="../">← Alle Homepage-Beispiele von lotayo Webdesign ansehen</a>
+  <div class="foot-grid">
+    <div><h4>Fitnessstudio Musterkraft</h4><p>Trainiere, wann du willst – 24/7 geöffnet<br>Musterstraße 12 · 12345 Musterstadt</p></div>
+    <div><h4>Kontakt</h4><p>Telefon: 01234 567890<br>E-Mail: kontakt@beispiel.de</p></div>
+    <div><h4>Rechtliches</h4><p><a href="#">Impressum</a><br><a href="#">Datenschutz</a><br><a href="#">AGB</a></p></div>
+  </div>
+  <p class="demo-note">Dies ist eine Demo-/Beispielseite von lotayo Webdesign. Das dargestellte Unternehmen, alle Personen, Bewertungen und Angaben sind fiktiv und dienen nur zur Veranschaulichung.</p>
+</div></footer>
+</body>
+</html>
